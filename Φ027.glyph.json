@@ -1,0 +1,1 @@
+{"definitions":{"Φ":{"kind":"expr","meta":{},"source":"(λ (α β γ δ ε ζ η θ ξ σ) (× (+ ε (+ β η)) (+ (+ δ (× ε η)) (+ (+ γ (+ ε η)) (× α δ)))))"}},"entry":"Φ","format":"918.compute-alphabet","meta":{},"version":1}

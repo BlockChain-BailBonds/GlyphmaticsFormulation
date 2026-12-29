@@ -1,0 +1,1 @@
+{"definitions":{"Ν":{"kind":"expr","meta":{},"source":"(λ (s) (÷ (Σ s) (length s)))"}},"entry":"Ν","format":"918.compute-alphabet","meta":{},"version":1}

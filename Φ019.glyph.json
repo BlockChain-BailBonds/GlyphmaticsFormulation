@@ -1,0 +1,1 @@
+{"definitions":{"Ρ13":{"kind":"expr","meta":{},"source":"(λ (α β γ) (× α (+ α (× β (+ α γ)))))"}},"entry":"Ρ13","format":"918.compute-alphabet","meta":{},"version":1}

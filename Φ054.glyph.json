@@ -1,0 +1,1 @@
+{"definitions":{"δ":{"kind":"expr","meta":{},"source":"(λ (χ α β) (? (< χ α) α (? (< β χ) β χ)))"},"ς":{"kind":"expr","meta":{},"source":"(λ (χ) ((λ (τ) (× (× τ τ) (- 3 (× 2 τ)))) (δ χ 0 1)))"}},"entry":"ς","format":"918.compute-alphabet","meta":{},"version":1}

@@ -1,0 +1,1 @@
+{"definitions":{"Ω":{"kind":"expr","meta":{},"source":"(λ (b c d e x y) (list (+ x b) (+ y (+ c (+ (× d x) (× e (× x x)))))))"}},"entry":"Ω","format":"918.compute-alphabet","meta":{},"version":1}

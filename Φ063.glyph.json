@@ -1,0 +1,1 @@
+{"definitions":{"α":{"kind":"expr","meta":{},"source":"(λ (a b) (+ a b))"},"ε":{"kind":"expr","meta":{},"source":"(λ (a b) (? (= a 0) 0 (? (= b 0) 0 (× a b))))"},"η":{"kind":"expr","meta":{},"source":"(λ (x m b) (α (ε x m) b))"}},"entry":"η","format":"918.compute-alphabet","meta":{},"version":1}

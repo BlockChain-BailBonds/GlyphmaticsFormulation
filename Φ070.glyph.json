@@ -1,0 +1,1 @@
+{"definitions":{"Γ":{"kind":"expr","meta":{},"source":"(λ (ϖ1 ϖ2 ϖ0 ϖ4 ϖ3) (? ϖ1 (? ϖ2 (? ϖ0 (? ϖ4 (? ϖ3 5 4) 3) 2) 1) 0))"}},"entry":"Γ","format":"918.compute-alphabet","meta":{},"version":1}

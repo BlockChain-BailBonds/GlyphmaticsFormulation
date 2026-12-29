@@ -1,0 +1,1 @@
+{"definitions":{"Ρ6":{"kind":"expr","meta":{},"source":"(λ (α β γ) (× (+ α α) (+ α (× β γ))))"}},"entry":"Ρ6","format":"918.compute-alphabet","meta":{},"version":1}

@@ -1,0 +1,1 @@
+{"definitions":{"Ρ5":{"kind":"expr","meta":{},"source":"(λ (α β γ) (× (+ α α) (+ β γ)))"}},"entry":"Ρ5","format":"918.compute-alphabet","meta":{},"version":1}

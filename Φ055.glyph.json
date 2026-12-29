@@ -1,0 +1,1 @@
+{"definitions":{"λΥ":{"kind":"expr","meta":{},"source":"(λ (ρ γ β) (+ (+ (× .299 ρ) (× .587 γ)) (× .114 β)))"}},"entry":"λΥ","format":"918.compute-alphabet","meta":{},"version":1}

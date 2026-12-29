@@ -1,0 +1,1 @@
+{"definitions":{"α":{"kind":"expr","meta":{},"source":"(λ (a b) (+ a b))"},"κ":{"kind":"expr","meta":{},"source":"(λ (x y ϖ0 ϖ1) (list (α x ϖ0) (α y ϖ1)))"}},"entry":"κ","format":"918.compute-alphabet","meta":{},"version":1}

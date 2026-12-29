@@ -1,0 +1,1 @@
+{"definitions":{"ζ":{"kind":"expr","meta":{},"source":"(λ (x) (? (< x -10) -10 (? (< 10 x) 10 x)))"}},"entry":"ζ","format":"918.compute-alphabet","meta":{},"version":1}

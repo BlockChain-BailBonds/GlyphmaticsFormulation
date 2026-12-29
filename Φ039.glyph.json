@@ -1,0 +1,1 @@
+{"definitions":{"ΩY":{"kind":"expr","meta":{},"source":"(λ (j ϖ0) (? (< j 8) 2 (? (< ϖ0 1.9057600000000001) (? (< j 16) 4 (? (< ϖ0 0.844254) 8 4)) 2)))"}},"entry":"ΩY","format":"918.compute-alphabet","meta":{},"version":1}

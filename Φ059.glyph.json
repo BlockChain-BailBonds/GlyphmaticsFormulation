@@ -1,0 +1,1 @@
+{"definitions":{"γ":{"kind":"expr","meta":{},"source":"(λ (x) (? (< x 0) (- 0 x) x))"}},"entry":"γ","format":"918.compute-alphabet","meta":{},"version":1}

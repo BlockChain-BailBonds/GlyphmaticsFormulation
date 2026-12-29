@@ -1,0 +1,1 @@
+{"definitions":{"Α":{"kind":"expr","meta":{},"source":"(λ (ϖ0 ϖ1 ϖ2) (× (+ (× 0.7 ϖ0) (× 0.3 ϖ1)) ϖ2))"}},"entry":"Α","format":"918.compute-alphabet","meta":{},"version":1}

@@ -1,0 +1,1 @@
+{"definitions":{"Π":{"kind":"expr","meta":{},"source":"(λ (x y) (list x 0))"}},"entry":"Π","format":"918.compute-alphabet","meta":{},"version":1}

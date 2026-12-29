@@ -1,0 +1,1 @@
+{"definitions":{"ℰ":{"kind":"expr","meta":{},"source":"(λ (x L) (× (- (× (/ x L) (/ x L)) 1) (- (× (/ x L) (/ x L)) 1)))"}},"entry":"ℰ","format":"918.compute-alphabet","meta":{},"version":1}

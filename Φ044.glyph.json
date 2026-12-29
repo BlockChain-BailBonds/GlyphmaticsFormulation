@@ -1,0 +1,1 @@
+{"definitions":{"ν":{"kind":"expr","meta":{},"source":"(λ (i) (* 250 i))"}},"entry":"ν","format":"918.compute-alphabet","meta":{},"version":1}

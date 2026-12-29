@@ -1,0 +1,1 @@
+{"definitions":{"Λ":{"kind":"expr","meta":{},"source":"(λ (x u y v) (? (= x y) (< u v) (< y x)))"}},"entry":"Λ","format":"918.compute-alphabet","meta":{},"version":1}

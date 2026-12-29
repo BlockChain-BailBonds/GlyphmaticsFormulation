@@ -1,0 +1,1 @@
+{"definitions":{"δ":{"kind":"expr","meta":{},"source":"(λ (ϖ0) (/ (Σ ϖ0) (length ϖ0)))"}},"entry":"δ","format":"918.compute-alphabet","meta":{},"version":1}

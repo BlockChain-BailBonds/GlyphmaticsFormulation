@@ -1,0 +1,1 @@
+{"definitions":{"α":{"kind":"expr","meta":{},"source":"(λ (a b) (+ a b))"}},"entry":"α","format":"918.compute-alphabet","meta":{},"version":1}

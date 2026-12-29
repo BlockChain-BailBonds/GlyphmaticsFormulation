@@ -1,0 +1,1 @@
+{"definitions":{"Φ":{"kind":"expr","meta":{},"source":"(λ (c a b) (? (= c 0) (list c a b) (list c b a)))"}},"entry":"Φ","format":"918.compute-alphabet","meta":{},"version":1}

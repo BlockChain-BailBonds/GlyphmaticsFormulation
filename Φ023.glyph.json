@@ -1,0 +1,1 @@
+{"definitions":{"Ρ17":{"kind":"expr","meta":{},"source":"(λ (α β γ) (× α (+ β (× α γ))))"}},"entry":"Ρ17","format":"918.compute-alphabet","meta":{},"version":1}
